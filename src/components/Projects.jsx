@@ -28,8 +28,7 @@ const projects = [
     'Developed 90-day sales forecasting models using Scikit-learn and integrated SQLite with SQLAlchemy for efficient data management',
     'Automated Excel report generation using OpenPyXL and PDF report creation using FPDF2 for business stakeholders',
   ],
-  tech: [
-    'Python','Streamlit','Pandas',NumPy','Plotly','SQLite', 'SQLAlchemy','Scikit-learn','OpenPyXL', 'FPDF2'],
+  tech: ['Python','Streamlit','Pandas','NumPy','Plotly','SQLite', 'SQLAlchemy','Scikit-learn','OpenPyXL', 'FPDF2'],
   github: 'https://github.com/JNANAVIGOWDA',
   accent: '#4F8EF7',
   icon: '📊',
@@ -44,8 +43,7 @@ const projects = [
     'Built dynamic PHP-powered portfolio pages with JavaScript-based filtering, repository search, and interactive analytics',
     'Implemented automated portfolio generation to showcase coding statistics, featured projects, and GitHub activity in real time',
   ],
-  tech: [
-    'PHP','Python','MySQL',JavaScript',GitHub REST API'],
+  tech: ['PHP','Python','MySQL','JavaScript','GitHub REST API'],
   github: 'https://github.com/JNANAVIGOWDA',
   accent: '#F4A261',
   icon: '💻',
