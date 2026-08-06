@@ -8,8 +8,8 @@ const education = [
     short: 'MCA',
     institution: 'Atria Institute of Technology',
     location: 'Hebbal, Bengaluru',
-    period: '2024 – May 2026',
-    gpa: '8.5 / 10',
+    period: '2024 – June 2026',
+    gpa: '8.7 / 10',
     highlights: [
       'Specialized in Full Stack Web Development & Software Engineering',
       'Hands-on projects using Python, Django, React, MySQL',
@@ -24,7 +24,7 @@ const education = [
     institution: 'Sahyadri Science College',
     location: 'Shivamogga, Karnataka',
     period: '2021 – Aug 2024',
-    gpa: '8.7 / 10',
+    gpa: '8.2 / 10',
     highlights: [
       'Strong foundation in Computer Science fundamentals',
       'PHP & MySQL internship at Innovant IT Solutions',
