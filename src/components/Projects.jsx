@@ -29,7 +29,7 @@ const projects = [
     'Automated Excel report generation using OpenPyXL and PDF report creation using FPDF2 for business stakeholders',
   ],
   tech: [
-    'Python','Streamlit',Pandas',NumPy','Plotly','SQLite', 'SQLAlchemy','Scikit-learn','OpenPyXL', 'FPDF2'],
+    'Python','Streamlit','Pandas',NumPy','Plotly','SQLite', 'SQLAlchemy','Scikit-learn','OpenPyXL', 'FPDF2'],
   github: 'https://github.com/JNANAVIGOWDA',
   accent: '#4F8EF7',
   icon: '📊',
