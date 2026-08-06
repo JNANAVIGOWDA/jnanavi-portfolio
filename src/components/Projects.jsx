@@ -19,6 +19,38 @@ const projects = [
     icon: '🧠',
   },
   {
+  title: 'Enterprise E-Commerce Data Analytics & Forecasting System',
+  tagline: 'Business intelligence dashboard with AI-powered sales forecasting',
+  description: 'An enterprise-grade analytics platform built with Streamlit that analyzes over 54,000 sales transactions, delivering interactive dashboards, customer insights, and 90-day sales forecasting for strategic business decisions.',
+  highlights: [
+    'Built an interactive business intelligence dashboard using Streamlit with dynamic KPI visualizations and executive-level reporting',
+    'Performed data cleaning, exploratory data analysis (EDA), RFM customer segmentation, cohort analysis, and market basket analysis to uncover actionable business insights',
+    'Developed 90-day sales forecasting models using Scikit-learn and integrated SQLite with SQLAlchemy for efficient data management',
+    'Automated Excel report generation using OpenPyXL and PDF report creation using FPDF2 for business stakeholders',
+  ],
+  tech: [
+    'Python','Streamlit',Pandas',NumPy','Plotly','SQLite', 'SQLAlchemy','Scikit-learn','OpenPyXL', 'FPDF2'],
+  github: 'https://github.com/JNANAVIGOWDA',
+  accent: '#4F8EF7',
+  icon: '📊',
+},
+  {
+  title: 'Smart Developer Portfolio Builder & Analyzer',
+  tagline: 'GitHub-powered portfolio automation & coding analytics',
+  description: 'A full-stack application that automatically fetches GitHub repositories and developer activity to generate a professional portfolio with real-time coding statistics and repository insights.',
+  highlights: [
+    'Integrated the GitHub REST API to automatically retrieve repositories, contribution data, and developer activity',
+    'Designed robust data extraction, transformation, and storage workflows using PHP, Python, and MySQL',
+    'Built dynamic PHP-powered portfolio pages with JavaScript-based filtering, repository search, and interactive analytics',
+    'Implemented automated portfolio generation to showcase coding statistics, featured projects, and GitHub activity in real time',
+  ],
+  tech: [
+    'PHP','Python','MySQL',JavaScript',GitHub REST API'],
+  github: 'https://github.com/JNANAVIGOWDA',
+  accent: '#F4A261',
+  icon: '💻',
+},
+  {
     title: 'Hospital Management System',
     tagline: 'Multi-role web app for doctors and patients',
     description: 'A comprehensive hospital management platform built with PHP MVC architecture supporting two roles — doctors and patients — with appointment booking, prescription management, and secure session authentication.',
